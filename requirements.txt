@@ -1,0 +1,4 @@
+spy-der
+pyannote.metrics
+pandas
+tabulate
